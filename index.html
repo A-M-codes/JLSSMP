@@ -14,9 +14,9 @@
         grid-template-columns: 1fr 1fr;
         column-gap: 40px;
         padding:20px;
-        margin-top: 150px;
-        margin-top: -65px;
-        z-index: 2;
+        margin-top: 20px;
+        
+        z-index: 1;
      }
     
      .Desc1 {
@@ -24,19 +24,21 @@
         transition: transform 0.2s ease;
         padding: 5px;
         height: auto;
+        border-radius: 5px;
      }
 
 
     .Desc1:hover {
-      transfrom: scale(1.04);
+      transform: scale(1.04);
     }
     .img1 {
       background-color: #0F172A;
       transition: transform 0.2s ease;
       height:auto;
+      border-radius: 5px;
     }
 .img1:hover {
-      transfrom: scale(1.04);
+      transform: scale(1.04);
     }
     p {
       font-size: clamp(4px, 2vw, 18px);
@@ -50,7 +52,7 @@
     }
 
     .title {
-      font-size: clamp(28px, 5vw, 64px)
+      font-size: clamp(28px, 5vw, 64px);
       position: absolute;
       top: 20px;
       z-index: 2;
