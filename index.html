@@ -3,7 +3,7 @@
 <head>
   <title>JLSSMP-Join now</title>
   <style>
-    body { margin: 0; overflow-x: hidden; background-color: #FFFFFF; }
+    body { margin: 0; overflow-x: hidden; background-color: #F5F5F7; }
      .row-one {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -13,7 +13,7 @@
      }
     
      .Desc1 {
-        background-color: #F5F5F7;
+        background-color: #FFFFFF;
         transition: transform 0.2s ease;
         padding: 5px;
         height: auto;
@@ -53,7 +53,8 @@
       font-size: clamp(28px, 5vw, 64px);
       position: absolute;      
       text-align: center;
-      font-family: Impact, "Arial White", sans-serif;
+      font-family: Impact, "Arial Black", sans-serif;
+      left:20px;
     }
 
     .header{
@@ -67,6 +68,8 @@
       height:auto;
       object-fit:contain;
       background-color: black;
+      transition: transform 0.2s ease;
+      border-radius: 0 0 24px 24px;
     }
     }
 .logo:hover {
@@ -74,20 +77,42 @@
     }
 
     .navbar {
-      width=
+      width: 100%
+    }
+
+    .square {
+      width: clamp(180px, 19.5vw, 250px);
+      height:  clamp(125px, 13.7vw, 175px);
+      background-color: #FFFFFF;
+      border-radius: 24px;
+      transition: transform 0.2s ease;
+      left:15px;
+      position:absolute;
+    }
+.square:hover {
+      transform: scale(1.04);
+    }
+    .join-text {
+      width: 150px;
+      left:20px;
+      position:absolute;
     }
   </style>
 </head>
 <body>
 <div class="navbar"></div>
 <div class="header">
-<h1 id="head" class="title"> Welcome to the JLSSMP website</h1>
+<div class="square">
+<h1 id="head" class="title"> Welcome to the JLS SMP website</h1>
+<h4 class="join-text">Click this button to see the IP address for either Java or bedrock edition!</h4>
+<div>
+</div>
 <center> <img class="logo" src="Screenshot 2026-12-01 221801.png"> </center>
-
+</div>
   <div class="row-one">
   <div class="Desc1">
     <h3>This Website:</h3>
-    <p> Welcome to the website of JLSSMP! Here, you can find how to join, start the server by yourself, and how to contact the owner, along with other things. This is the official Minecraft JLS server, JLSSMP.</p>
+    <p> Welcome to the website of JLS SMP! Here, you can find how to join, start the server by yourself, and how to contact the owner, along with other things. This is the official Minecraft JLS server, JLS SMP.</p>
   </div>
   <div class="img1">
     <img class="img" src="Screenshot%202026-12-01%20175656.png">
