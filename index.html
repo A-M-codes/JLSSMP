@@ -71,6 +71,19 @@
       transition: transform 0.2s ease;
       border-radius: 0 0 24px 24px;
     }
+    .square {
+      width: clamp(180px, 19.5vw, 250px);
+      height:  clamp(125px, 13.7vw, 175px);
+      background-color: #FFFFFF;
+      border-radius: 24px;
+      transition: transform 0.2s ease;
+      left:15px;
+      position:absolute;
+      z-index: 2;
+    }
+.square:hover {
+      transform: scale(1.04);
+    }
     }
 .logo:hover {
       transform: scale(1.04);
