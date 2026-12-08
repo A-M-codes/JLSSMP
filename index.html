@@ -102,7 +102,7 @@
     
     .join-text {
       margin-left:5px;
-      font-size: clamp(16px, 2vw, 24px);
+      font-size: clamp(8x, 2vw, 24px);
       top: 35px;
       
       margin-right: 5px;
@@ -144,17 +144,17 @@
 
 
 
-      
+    @media (max-width: 1024px) {
+  .row-two,
+  .row-three {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 0px;
+    margin-bottom: 50px;
+  }
 
-
-    .row-two {
-        display: grid;
-        grid-template-columns: 3fr 2fr 2fr;
-        column-gap: 40px;
-        padding:20px;
-        margin-top: 0;
-        margin-bottom: 50px;
-     }
 
     
     .Desc2 {
@@ -236,13 +236,7 @@
 
 
 
-      .row-three {
-        display: grid;
-        grid-template-columns: 8fr 2fr;
-        column-gap: 20px;
-        padding:20px;
-        margin-top: 0;
-     }
+
 
     
     .Desc3 {
